@@ -1,6 +1,6 @@
 Welcome to the wasmer_C_test_react wiki!
 
-# オンラインCコンパイラ - キャッシング技術解説
+# オンラインCコンパイラ＿ロード速度の改善
 
 ## プロジェクト概要
 
