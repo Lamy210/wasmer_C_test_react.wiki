@@ -25,36 +25,6 @@ Welcome to the wasmer_C_test_react wiki!
    - 同一コードの再コンパイルを回避
    - ソースコードのハッシュベースでのキャッシュキー生成
 
-### wasmCache.js の主要機能
-
-```javascript
-// メモリキャッシュ（アプリケーションライフサイクル内で有効）
-const memoryCache = new Map();
-
-// キャッシュユーティリティ作成
-export const createWasmCache = (dbName = 'wasm-cache', storeName = 'modules', dbVersion = 1) => {
-  // DB操作関数
-  const openDB = () => { /* IndexedDB初期化処理 */ };
-  
-  // モジュール取得関数（メモリ→DB）
-  const getModule = async (key) => { /* 段階的キャッシュ検索 */ };
-  
-  // モジュール保存関数（メモリ+DB）
-  const storeModule = async (key, module) => { /* 両キャッシュに保存 */ };
-  
-  // キャッシュクリア関数
-  const clearCache = async () => { /* 全キャッシュリセット */ };
-  
-  // その他補助機能...
-};
-
-// コードハッシュ生成関数
-export const generateHash = (str) => { /* ハッシュ計算 */ };
-
-// ブラウザ互換性チェック
-export const isWasmStoreSupported = () => { /* WASM保存サポート確認 */ };
-```
-
 ### App.js でのキャッシュ活用フロー
 
 1. **アプリ初期化時：**
